@@ -1,5 +1,6 @@
 from __future__ import annotations
 import json
+import warnings
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -11,6 +12,13 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.ensemble import RandomForestClassifier, ExtraTreesClassifier, HistGradientBoostingClassifier
 from sklearn.metrics import average_precision_score, roc_auc_score, precision_score, recall_score, f1_score, fbeta_score
 from .features import CATEGORICAL
+
+
+warnings.filterwarnings(
+    "ignore",
+    message="X does not have valid feature names, but LGBMClassifier was fitted with feature names",
+    category=UserWarning,
+)
 
 
 def optional_model_skip_message(name: str, exc: Exception) -> str:
