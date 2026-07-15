@@ -1,0 +1,75 @@
+{
+  "selected_model": "rank_ensemble",
+  "ensemble_weights": {
+    "logistic_regression": 0.95,
+    "random_forest": 0.05
+  },
+  "threshold": 0.2892961876832844,
+  "selection_rule": "Highest validation capture@25, then PR-AUC and ROC-AUC; test used once after selection.",
+  "validation_model_comparison": [
+    {
+      "model": "xgboost",
+      "roc_auc": 0.7061993408746772,
+      "pr_auc": 0.444183809196635,
+      "precision": 0.6785714285714286,
+      "recall": 0.18446601941747573,
+      "f1": 0.2900763358778626,
+      "capture_at_25": 0.5048543689320388
+    },
+    {
+      "model": "rank_ensemble",
+      "roc_auc": 0.7093724948784181,
+      "pr_auc": 0.45264063753005845,
+      "precision": 0.27715355805243447,
+      "recall": 0.7184466019417476,
+      "f1": 0.4,
+      "capture_at_25": 0.49514563106796117
+    },
+    {
+      "model": "logistic_regression",
+      "roc_auc": 0.7094726997416942,
+      "pr_auc": 0.4539351965815458,
+      "precision": 0.31958762886597936,
+      "recall": 0.6019417475728155,
+      "f1": 0.4175084175084175,
+      "capture_at_25": 0.4854368932038835
+    },
+    {
+      "model": "extra_trees",
+      "roc_auc": 0.6903001692348802,
+      "pr_auc": 0.4114369125233899,
+      "precision": 0.3793103448275862,
+      "recall": 0.42718446601941745,
+      "f1": 0.4018264840182648,
+      "capture_at_25": 0.4563106796116505
+    },
+    {
+      "model": "lightgbm",
+      "roc_auc": 0.6864033134408123,
+      "pr_auc": 0.415663795425536,
+      "precision": 0.31413612565445026,
+      "recall": 0.5825242718446602,
+      "f1": 0.40816326530612246,
+      "capture_at_25": 0.44660194174757284
+    },
+    {
+      "model": "random_forest",
+      "roc_auc": 0.6863365101986283,
+      "pr_auc": 0.38465669000512626,
+      "precision": 0.4473684210526316,
+      "recall": 0.3300970873786408,
+      "f1": 0.37988826815642457,
+      "capture_at_25": 0.4368932038834951
+    }
+  ],
+  "test": {
+    "roc_auc": 0.7070085929108487,
+    "pr_auc": 0.5267621253037511,
+    "precision": 0.31592689295039167,
+    "recall": 0.8642857142857143,
+    "f1": 0.4627151051625239,
+    "capture_at_25": 0.5
+  },
+  "random_capture_at_25": 0.25,
+  "lift_over_random_at_25": 2.0
+}

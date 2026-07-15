@@ -1,0 +1,501 @@
+claim_id,denial_probability,predicted_denial,risk_tier,top_risk_factors,explanation
+CCLM-00372,0.9995999999999999,1,High,required prior authorization is not on file; supporting documentation appears incomplete; payer id P008,"This claim has an estimated 100% denial risk, mainly because required prior authorization is not on file, supporting documentation appears incomplete and payer id P008. Review the highlighted fields and correct or confirm them before submission. This is a risk estimate, not a guarantee of denial."
+CCLM-00087,0.9964,1,High,supporting documentation appears incomplete; insurance eligibility was not verified; submission occurred more than 30 days after service,"This claim has an estimated 100% denial risk, mainly because supporting documentation appears incomplete, insurance eligibility was not verified and submission occurred more than 30 days after service. Review the highlighted fields and correct or confirm them before submission. This is a risk estimate, not a guarantee of denial."
+CCLM-00082,0.9908999999999999,1,High,supporting documentation appears incomplete; total billed; insurance eligibility was not verified,"This claim has an estimated 99% denial risk, mainly because supporting documentation appears incomplete, total billed and insurance eligibility was not verified. Review the highlighted fields and correct or confirm them before submission. This is a risk estimate, not a guarantee of denial."
+CCLM-00177,0.9907999999999999,1,High,required prior authorization is not on file; supporting documentation appears incomplete; submission occurred more than 30 days after service,"This claim has an estimated 99% denial risk, mainly because required prior authorization is not on file, supporting documentation appears incomplete and submission occurred more than 30 days after service. Review the highlighted fields and correct or confirm them before submission. This is a risk estimate, not a guarantee of denial."
+CCLM-00285,0.9902,1,High,required prior authorization is not on file; supporting documentation appears incomplete; total billed,"This claim has an estimated 99% denial risk, mainly because required prior authorization is not on file, supporting documentation appears incomplete and total billed. Review the highlighted fields and correct or confirm them before submission. This is a risk estimate, not a guarantee of denial."
+CCLM-00049,0.9896999999999999,1,High,required prior authorization is not on file; supporting documentation appears incomplete; a required referral is not on file,"This claim has an estimated 99% denial risk, mainly because required prior authorization is not on file, supporting documentation appears incomplete and a required referral is not on file. Review the highlighted fields and correct or confirm them before submission. This is a risk estimate, not a guarantee of denial."
+CCLM-00213,0.9884999999999999,1,High,required prior authorization is not on file; submission occurred more than 30 days after service; total billed,"This claim has an estimated 99% denial risk, mainly because required prior authorization is not on file, submission occurred more than 30 days after service and total billed. Review the highlighted fields and correct or confirm them before submission. This is a risk estimate, not a guarantee of denial."
+CCLM-00259,0.9844999999999999,1,High,required prior authorization is not on file; a required referral is not on file; payer id P008,"This claim has an estimated 98% denial risk, mainly because required prior authorization is not on file, a required referral is not on file and payer id P008. Review the highlighted fields and correct or confirm them before submission. This is a risk estimate, not a guarantee of denial."
+CCLM-00352,0.982,1,High,required prior authorization is not on file; supporting documentation appears incomplete; the expected payment is low relative to billed charges,"This claim has an estimated 98% denial risk, mainly because required prior authorization is not on file, supporting documentation appears incomplete and the expected payment is low relative to billed charges. Review the highlighted fields and correct or confirm them before submission. This is a risk estimate, not a guarantee of denial."
+CCLM-00344,0.9803999999999999,1,High,required prior authorization is not on file; supporting documentation appears incomplete; payer id P010,"This claim has an estimated 98% denial risk, mainly because required prior authorization is not on file, supporting documentation appears incomplete and payer id P010. Review the highlighted fields and correct or confirm them before submission. This is a risk estimate, not a guarantee of denial."
+CCLM-00136,0.9798,1,High,total billed; supporting documentation appears incomplete; a required referral is not on file,
+CCLM-00023,0.9769999999999999,1,High,required prior authorization is not on file; supporting documentation appears incomplete; submission occurred more than 30 days after service,
+CCLM-00416,0.9736999999999999,1,High,required prior authorization is not on file; insurance eligibility was not verified; total billed,
+CCLM-00446,0.9694999999999999,1,High,supporting documentation appears incomplete; insurance eligibility was not verified; payer type Medicaid MCO,
+CCLM-00163,0.9688999999999999,1,High,required prior authorization is not on file; a required referral is not on file; payer id P008,
+CCLM-00062,0.9688,1,High,required prior authorization is not on file; insurance eligibility was not verified; payer id P006,
+CCLM-00013,0.967,1,High,required prior authorization is not on file; insurance eligibility was not verified; total billed,
+CCLM-00028,0.9658,1,High,supporting documentation appears incomplete; insurance eligibility was not verified; payer type Medicaid MCO,
+CCLM-00383,0.9629,1,High,insurance eligibility was not verified; a required referral is not on file; payer id P008,
+CCLM-00279,0.9595999999999999,1,High,supporting documentation appears incomplete; submission occurred more than 30 days after service; payer type Medicaid MCO,
+CCLM-00459,0.9588,1,High,required prior authorization is not on file; insurance eligibility was not verified; payer type Medicaid MCO,
+CCLM-00135,0.9547999999999999,1,High,supporting documentation appears incomplete; insurance eligibility was not verified; total billed,
+CCLM-00470,0.9512999999999999,1,High,required prior authorization is not on file; total billed; payer id P003,
+CCLM-00134,0.9506,1,High,required prior authorization is not on file; supporting documentation appears incomplete; a required referral is not on file,
+CCLM-00476,0.9503999999999999,1,High,supporting documentation appears incomplete; payer id P008; payer type Medicaid MCO,
+CCLM-00407,0.9478,1,High,required prior authorization is not on file; supporting documentation appears incomplete; total billed,
+CCLM-00280,0.9463999999999999,1,High,supporting documentation appears incomplete; insurance eligibility was not verified; visit type Inpatient,
+CCLM-00176,0.9424999999999999,1,High,required prior authorization is not on file; total billed; visit type Inpatient,
+CCLM-00099,0.9422999999999999,1,High,required prior authorization is not on file; payer type Medicaid MCO; the expected payment is low relative to billed charges,
+CCLM-00147,0.9405999999999999,1,High,required prior authorization is not on file; payer id P006; total billed,
+CCLM-00170,0.9370999999999999,1,High,supporting documentation appears incomplete; insurance eligibility was not verified; payer id P003,
+CCLM-00307,0.9367,1,High,supporting documentation appears incomplete; submission occurred more than 30 days after service; the claim was submitted later than typical,
+CCLM-00063,0.9364999999999999,1,High,insurance eligibility was not verified; submission occurred more than 30 days after service; payer type Medicaid MCO,
+CCLM-00481,0.9328,1,High,required prior authorization is not on file; submission occurred more than 30 days after service; the claim was submitted later than typical,
+CCLM-00221,0.9320999999999999,1,High,supporting documentation appears incomplete; payer id P008; payer type Medicaid MCO,
+CCLM-00380,0.9306000000000001,1,High,supporting documentation appears incomplete; submission occurred more than 30 days after service; the claim was submitted later than typical,
+CCLM-00386,0.9298,1,High,supporting documentation appears incomplete; submission occurred more than 30 days after service; total billed,
+CCLM-00477,0.9286000000000001,1,High,required prior authorization is not on file; visit type Inpatient; a referral is required,
+CCLM-00179,0.9217000000000001,1,High,required prior authorization is not on file; payer id P008; payer type Medicaid MCO,
+CCLM-00290,0.9191,1,High,required prior authorization is not on file; payer type Medicaid MCO; visit type Inpatient,
+CCLM-00125,0.9163,1,High,supporting documentation appears incomplete; submission occurred more than 30 days after service; payer id P003,
+CCLM-00165,0.9127,1,High,required prior authorization is not on file; payer id P006; a referral is required,
+CCLM-00214,0.9121999999999999,1,High,insurance eligibility was not verified; submission occurred more than 30 days after service; payer type Medicaid MCO,
+CCLM-00051,0.9113,1,High,required prior authorization is not on file; supporting documentation appears incomplete; referral status,
+CCLM-00370,0.909,1,High,insurance eligibility was not verified; payer id P008; payer type Medicaid MCO,
+CCLM-00272,0.9055,1,High,insurance eligibility was not verified; submission occurred more than 30 days after service; total billed,
+CCLM-00152,0.9037999999999999,1,High,supporting documentation appears incomplete; total billed; submission occurred more than 30 days after service,
+CCLM-00492,0.9036,1,High,supporting documentation appears incomplete; payer id P006; prior authorization status,
+CCLM-00500,0.9031,1,High,supporting documentation appears incomplete; submission occurred more than 30 days after service; the claim was submitted later than typical,
+CCLM-00037,0.9014,1,High,required prior authorization is not on file; insurance eligibility was not verified; a referral is required,
+CCLM-00463,0.8964,1,High,total billed; submission occurred more than 30 days after service; payer type Medicaid MCO,
+CCLM-00042,0.8956999999999999,1,High,required prior authorization is not on file; supporting documentation appears incomplete; a referral is required,
+CCLM-00180,0.8919999999999999,1,High,supporting documentation appears incomplete; payer id P008; payer type Medicaid MCO,
+CCLM-00085,0.8918999999999999,1,High,required prior authorization is not on file; visit type Inpatient; a referral is required,
+CCLM-00439,0.8916999999999999,1,High,supporting documentation appears incomplete; a required referral is not on file; payer id P003,
+CCLM-00116,0.8902,1,High,insurance eligibility was not verified; a required referral is not on file; payer type Medicaid MCO,
+CCLM-00117,0.8880999999999999,1,High,insurance eligibility was not verified; payer id P008; payer type Medicaid MCO,
+CCLM-00471,0.8832,1,High,required prior authorization is not on file; visit type Inpatient; payer id P010,
+CCLM-00203,0.8809,1,High,supporting documentation appears incomplete; payer type Medicaid MCO; prior authorization status,
+CCLM-00068,0.8786999999999999,1,High,supporting documentation appears incomplete; payer id P003; num diagnoses,
+CCLM-00252,0.8760999999999999,1,High,supporting documentation appears incomplete; total billed; visit type Inpatient,
+CCLM-00137,0.8739999999999999,1,High,insurance eligibility was not verified; payer id P008; payer type Medicaid MCO,
+CCLM-00094,0.8728,1,High,required prior authorization is not on file; submission occurred more than 30 days after service; visit type Inpatient,
+CCLM-00338,0.8725999999999999,1,High,insurance eligibility was not verified; payer id P008; payer type Medicaid MCO,
+CCLM-00377,0.8683000000000001,1,High,required prior authorization is not on file; visit type Inpatient; a referral is required,
+CCLM-00104,0.8672,1,High,required prior authorization is not on file; submission occurred more than 30 days after service; the claim was submitted later than typical,
+CCLM-00381,0.8635999999999999,1,High,supporting documentation appears incomplete; submission occurred more than 30 days after service; total billed,
+CCLM-00432,0.8627,1,High,required prior authorization is not on file; supporting documentation appears incomplete; num diagnoses,
+CCLM-00130,0.8621,1,High,supporting documentation appears incomplete; prior authorization status; prior authorization is required,
+CCLM-00204,0.8571,1,High,supporting documentation appears incomplete; a required referral is not on file; payer id P003,
+CCLM-00224,0.8561,1,High,required prior authorization is not on file; visit type Inpatient; a referral is required,
+CCLM-00019,0.8538999999999999,1,High,supporting documentation appears incomplete; payer type Medicaid MCO; visit type Inpatient,
+CCLM-00295,0.8504,1,High,insurance eligibility was not verified; payer type Medicaid MCO; the expected payment is low relative to billed charges,
+CCLM-00011,0.8497,1,High,insurance eligibility was not verified; total billed; payer type Medicaid MCO,
+CCLM-00334,0.8492999999999999,1,High,insurance eligibility was not verified; submission occurred more than 30 days after service; prior authorization status,
+CCLM-00468,0.8467,1,High,supporting documentation appears incomplete; payer id P006; prior authorization is required,
+CCLM-00217,0.8451,1,High,required prior authorization is not on file; payer id P003; a referral is required,
+CCLM-00174,0.8366999999999999,1,High,supporting documentation appears incomplete; prior authorization is required; a referral is required,
+CCLM-00388,0.8354999999999999,1,High,a required referral is not on file; payer id P008; payer type Medicaid MCO,
+CCLM-00222,0.8338,1,High,insurance eligibility was not verified; payer id P008; payer type Medicaid MCO,
+CCLM-00058,0.8337999999999999,1,High,supporting documentation appears incomplete; insurance eligibility was not verified; visit type Inpatient,
+CCLM-00392,0.8278,1,High,a required referral is not on file; payer id P008; payer type Medicaid MCO,
+CCLM-00239,0.8271999999999999,1,High,required prior authorization is not on file; payer type Medicaid MCO; the expected payment is low relative to billed charges,
+CCLM-00385,0.827,1,High,supporting documentation appears incomplete; payer id P003; visit type Inpatient,
+CCLM-00108,0.8261,1,High,supporting documentation appears incomplete; payer id P006; prior authorization is required,
+CCLM-00055,0.8258999999999999,1,High,required prior authorization is not on file; a referral is required; payer type Medicare Advantage,
+CCLM-00207,0.8238999999999999,1,High,a required referral is not on file; submission occurred more than 30 days after service; payer id P006,
+CCLM-00270,0.8209999999999998,1,High,payer id P008; submission occurred more than 30 days after service; payer type Medicaid MCO,
+CCLM-00255,0.8184,1,High,required prior authorization is not on file; payer id P003; a referral is required,
+CCLM-00124,0.8179,1,High,payer id P008; submission occurred more than 30 days after service; the claim was submitted later than typical,
+CCLM-00402,0.8153999999999999,1,High,required prior authorization is not on file; submission occurred more than 30 days after service; visit type Inpatient,
+CCLM-00461,0.8117,1,High,required prior authorization is not on file; total billed; visit type Inpatient,
+CCLM-00324,0.8116000000000001,1,High,required prior authorization is not on file; payer id P002; visit type Inpatient,
+CCLM-00294,0.8114999999999999,1,High,required prior authorization is not on file; payer type Medicaid MCO; the expected payment is low relative to billed charges,
+CCLM-00103,0.8098000000000001,1,High,required prior authorization is not on file; payer id P003; a referral is required,
+CCLM-00455,0.8064,1,High,a required referral is not on file; payer id P008; payer type Medicaid MCO,
+CCLM-00317,0.8052,1,High,supporting documentation appears incomplete; visit type Inpatient; prior authorization status,
+CCLM-00254,0.8048999999999998,1,High,supporting documentation appears incomplete; visit type Inpatient; prior authorization is required,
+CCLM-00365,0.8036,1,High,supporting documentation appears incomplete; visit type Inpatient; prior authorization is required,
+CCLM-00310,0.8012,1,High,insurance eligibility was not verified; payer id P006; visit type Inpatient,
+CCLM-00139,0.7995999999999999,1,High,supporting documentation appears incomplete; visit type Inpatient; prior authorization status,
+CCLM-00410,0.7988999999999999,1,High,insurance eligibility was not verified; submission occurred more than 30 days after service; the claim was submitted later than typical,
+CCLM-00088,0.7945,1,High,insurance eligibility was not verified; payer type Medicaid MCO; prior authorization status,
+CCLM-00003,0.7937000000000001,1,High,insurance eligibility was not verified; payer id P006; prior authorization is required,
+CCLM-00189,0.7908999999999999,1,High,insurance eligibility was not verified; payer id P006; visit type Inpatient,
+CCLM-00263,0.7898,1,High,required prior authorization is not on file; payer id P002; a referral is required,
+CCLM-00305,0.7884,1,High,submission occurred more than 30 days after service; the claim was submitted later than typical; total billed,
+CCLM-00288,0.7873,1,High,insurance eligibility was not verified; payer type Medicaid MCO; prior authorization is required,
+CCLM-00231,0.7867000000000001,1,High,insurance eligibility was not verified; payer id P006; prior authorization is required,
+CCLM-00345,0.7862,1,High,insurance eligibility was not verified; total billed; visit type Inpatient,
+CCLM-00006,0.7813,1,High,supporting documentation appears incomplete; payer id P010; prior authorization is required,
+CCLM-00098,0.7804,1,High,insurance eligibility was not verified; payer type Medicaid MCO; total billed,
+CCLM-00313,0.779,1,High,total billed; submission occurred more than 30 days after service; payer id P002,
+CCLM-00299,0.7770999999999999,1,High,supporting documentation appears incomplete; payer type Medicaid MCO; prior authorization status,
+CCLM-00447,0.7745,1,High,submission occurred more than 30 days after service; the claim was submitted later than typical; payer type Medicaid MCO,
+CCLM-00209,0.7689,1,High,insurance eligibility was not verified; payer type Medicaid MCO; prior authorization is required,
+CCLM-00143,0.7662,1,High,required prior authorization is not on file; payer id P002; a referral is required,
+CCLM-00182,0.7654,1,High,supporting documentation appears incomplete; payer id P006; prior authorization is required,
+CCLM-00032,0.7623,1,High,supporting documentation appears incomplete; prior authorization is required; a referral is required,
+CCLM-00382,0.7557,1,High,a required referral is not on file; payer id P008; payer type Medicaid MCO,
+CCLM-00405,0.755,1,High,supporting documentation appears incomplete; payer id P010; prior authorization is required,
+CCLM-00240,0.7536999999999999,1,High,supporting documentation appears incomplete; payer id P003; visit type Inpatient,
+CCLM-00166,0.7529,1,High,supporting documentation appears incomplete; prior authorization is required; a referral is required,
+CCLM-00053,0.7528999999999999,1,High,supporting documentation appears incomplete; payer id P003; prior authorization is required,
+CCLM-00054,0.7518999999999999,1,High,supporting documentation appears incomplete; total billed; payer id P002,
+CCLM-00187,0.7515999999999999,1,High,supporting documentation appears incomplete; payer id P003; prior authorization is required,
+CCLM-00473,0.7497,1,High,supporting documentation appears incomplete; submission occurred more than 30 days after service; the claim was submitted later than typical,
+CCLM-00046,0.7454,1,High,supporting documentation appears incomplete; payer id P002; visit type Inpatient,
+CCLM-00431,0.7439,1,High,supporting documentation appears incomplete; payer id P006; prior authorization status,
+CCLM-00154,0.7439,1,High,required prior authorization is not on file; payer id P002; a referral is required,
+CCLM-00115,0.7401,1,High,supporting documentation appears incomplete; submission occurred more than 30 days after service; the claim was submitted later than typical,
+CCLM-00311,0.7388,1,High,required prior authorization is not on file; num diagnoses; a referral is required,
+CCLM-00044,0.7359999999999999,1,High,insurance eligibility was not verified; payer type Medicaid MCO; the expected payment is low relative to billed charges,
+CCLM-00017,0.7354999999999999,1,High,supporting documentation appears incomplete; prior authorization status; payer id P010,
+CCLM-00102,0.7347999999999999,1,High,submission occurred more than 30 days after service; payer type Medicaid MCO; total billed,
+CCLM-00308,0.7334999999999999,1,High,supporting documentation appears incomplete; payer type Medicaid MCO; prior authorization status,
+CCLM-00491,0.7332,1,High,supporting documentation appears incomplete; payer id P010; prior authorization is required,
+CCLM-00173,0.7318,1,High,submission occurred more than 30 days after service; payer type Medicaid MCO; the claim was submitted later than typical,
+CCLM-00326,0.7313999999999999,1,High,payer id P008; payer type Medicaid MCO; prior authorization is required,
+CCLM-00443,0.7202,1,High,submission occurred more than 30 days after service; the claim was submitted later than typical; prior authorization status,
+CCLM-00328,0.7117999999999999,1,High,a required referral is not on file; payer type Medicaid MCO; the expected payment is low relative to billed charges,
+CCLM-00376,0.7081,1,High,submission occurred more than 30 days after service; payer type Medicaid MCO; the claim was submitted later than typical,
+CCLM-00378,0.7074999999999999,1,High,submission occurred more than 30 days after service; payer type Medicaid MCO; the expected payment is low relative to billed charges,
+CCLM-00190,0.7064999999999999,1,High,insurance eligibility was not verified; payer type Medicaid MCO; prior authorization is required,
+CCLM-00364,0.7054999999999999,1,High,supporting documentation appears incomplete; visit type Inpatient; prior authorization is required,
+CCLM-00077,0.7047,1,High,a required referral is not on file; payer id P006; the expected payment is low relative to billed charges,
+CCLM-00269,0.7042999999999999,1,High,a required referral is not on file; payer type Medicaid MCO; the expected payment is low relative to billed charges,
+CCLM-00304,0.7028,1,High,insurance eligibility was not verified; payer id P006; prior authorization status,
+CCLM-00196,0.7012999999999999,1,High,payer type Medicaid MCO; total billed; visit type Inpatient,
+CCLM-00230,0.6985,1,High,submission occurred more than 30 days after service; the claim was submitted later than typical; payer type Medicaid MCO,
+CCLM-00234,0.6977999999999999,1,High,required prior authorization is not on file; payer id P002; a referral is required,
+CCLM-00384,0.6969000000000001,1,High,supporting documentation appears incomplete; prior authorization status; a referral is required,
+CCLM-00248,0.6950999999999999,1,High,supporting documentation appears incomplete; num diagnoses; visit type Inpatient,
+CCLM-00397,0.6915999999999999,1,High,payer id P008; payer type Medicaid MCO; prior authorization status,
+CCLM-00157,0.6898,1,High,insurance eligibility was not verified; total billed; payer id P010,
+CCLM-00494,0.6877,1,High,payer id P008; payer type Medicaid MCO; visit type Inpatient,
+CCLM-00039,0.6871,1,High,supporting documentation appears incomplete; prior authorization status; prior authorization is required,
+CCLM-00253,0.6848999999999998,1,High,insurance eligibility was not verified; payer type Medicaid MCO; prior authorization is required,
+CCLM-00401,0.6785,1,High,supporting documentation appears incomplete; prior authorization status; payer type Medicare Advantage,
+CCLM-00235,0.6716000000000001,1,High,submission occurred more than 30 days after service; payer id P006; prior authorization is required,
+CCLM-00092,0.6706,1,High,total billed; visit type Inpatient; prior authorization status,
+CCLM-00318,0.6668000000000001,1,High,required prior authorization is not on file; total billed; visit type Inpatient,
+CCLM-00009,0.6652,1,High,payer id P008; payer type Medicaid MCO; the expected payment is low relative to billed charges,
+CCLM-00413,0.6643,1,High,insurance eligibility was not verified; payer id P003; prior authorization status,
+CCLM-00195,0.6636,1,High,payer id P008; payer type Medicaid MCO; total billed,
+CCLM-00247,0.6629,1,High,payer id P008; payer type Medicaid MCO; the expected payment is low relative to billed charges,
+CCLM-00475,0.6619,1,High,insurance eligibility was not verified; prior authorization status; payer id P010,
+CCLM-00151,0.6603,1,High,insurance eligibility was not verified; payer id P006; prior authorization is required,
+CCLM-00005,0.6564,1,High,payer id P008; payer type Medicaid MCO; the expected payment is low relative to billed charges,
+CCLM-00421,0.652,1,High,payer id P006; num diagnoses; visit type Inpatient,
+CCLM-00215,0.6518999999999999,1,High,payer id P008; payer type Medicaid MCO; prior authorization is required,
+CCLM-00354,0.6516,1,High,submission occurred more than 30 days after service; payer type Medicaid MCO; prior authorization is required,
+CCLM-00158,0.6504,1,High,supporting documentation appears incomplete; visit type Inpatient; prior authorization status,
+CCLM-00126,0.6496,1,High,supporting documentation appears incomplete; submission occurred more than 30 days after service; prior authorization status,
+CCLM-00191,0.6485000000000001,1,High,total billed; payer type Medicaid MCO; the expected payment is low relative to billed charges,
+CCLM-00296,0.6472,1,High,insurance eligibility was not verified; total billed; prior authorization status,
+CCLM-00360,0.6462000000000001,1,High,total billed; payer id P006; prior authorization status,
+CCLM-00467,0.6460999999999999,1,High,payer id P008; payer type Medicaid MCO; visit type Inpatient,
+CCLM-00202,0.6444,1,High,supporting documentation appears incomplete; visit type Inpatient; prior authorization is required,
+CCLM-00435,0.6382,1,High,payer id P008; payer type Medicaid MCO; total billed,
+CCLM-00474,0.6346,1,High,total billed; payer id P006; visit type Inpatient,
+CCLM-00206,0.6346,1,High,payer id P008; payer type Medicaid MCO; the expected payment is low relative to billed charges,
+CCLM-00488,0.6338,1,High,payer id P008; payer type Medicaid MCO; the expected payment is low relative to billed charges,
+CCLM-00375,0.6328999999999999,1,High,payer id P008; payer type Medicaid MCO; the expected payment is low relative to billed charges,
+CCLM-00478,0.6305,1,High,payer id P008; payer type Medicaid MCO; prior authorization status,
+CCLM-00268,0.6287,1,High,submission occurred more than 30 days after service; payer type Medicaid MCO; the claim was submitted later than typical,
+CCLM-00341,0.6242,1,High,a required referral is not on file; payer id P006; prior authorization is required,
+CCLM-00184,0.6238999999999999,1,High,payer type Medicaid MCO; visit type Inpatient; prior authorization is required,
+CCLM-00390,0.6208,1,High,payer id P003; total billed; visit type Inpatient,
+CCLM-00040,0.6164,1,High,total billed; visit type Inpatient; prior authorization is required,
+CCLM-00257,0.6152,1,High,payer id P006; prior authorization status; prior authorization is required,
+CCLM-00339,0.6133,1,High,payer id P008; payer type Medicaid MCO; the expected payment is low relative to billed charges,
+CCLM-00073,0.6083999999999999,1,High,payer id P008; payer type Medicaid MCO; prior authorization is required,
+CCLM-00168,0.6077,1,High,a required referral is not on file; visit type Inpatient; prior authorization status,
+CCLM-00192,0.6072,1,High,payer type Medicaid MCO; visit type Inpatient; prior authorization is required,
+CCLM-00282,0.6069,1,High,a required referral is not on file; payer id P006; the expected payment is low relative to billed charges,
+CCLM-00114,0.6048,1,High,total billed; payer id P003; visit type Inpatient,
+CCLM-00199,0.5985,1,Medium,insurance eligibility was not verified; prior authorization status; a referral is required,
+CCLM-00178,0.5953999999999999,1,Medium,payer id P008; payer type Medicaid MCO; the expected payment is low relative to billed charges,
+CCLM-00004,0.5932,1,Medium,total billed; payer id P003; visit type Inpatient,
+CCLM-00314,0.5927,1,Medium,a required referral is not on file; payer id P003; visit type Inpatient,
+CCLM-00331,0.5926,1,Medium,insurance eligibility was not verified; prior authorization status; a referral is required,
+CCLM-00212,0.592,1,Medium,a required referral is not on file; payer type Medicaid MCO; visit type Inpatient,
+CCLM-00464,0.5891,1,Medium,submission occurred more than 30 days after service; total billed; the claim was submitted later than typical,
+CCLM-00337,0.5868999999999999,1,Medium,supporting documentation appears incomplete; visit type Inpatient; prior authorization status,
+CCLM-00487,0.5851,1,Medium,submission occurred more than 30 days after service; the claim was submitted later than typical; payer id P010,
+CCLM-00424,0.5847999999999999,1,Medium,submission occurred more than 30 days after service; payer type Medicaid MCO; prior authorization is required,
+CCLM-00014,0.5835999999999999,1,Medium,a required referral is not on file; payer type Medicaid MCO; prior authorization is required,
+CCLM-00408,0.5831999999999999,1,Medium,payer id P008; payer type Medicaid MCO; prior authorization status,
+CCLM-00080,0.583,1,Medium,submission occurred more than 30 days after service; payer id P002; the claim was submitted later than typical,
+CCLM-00142,0.5771,1,Medium,required prior authorization is not on file; a referral is required; service month num,
+CCLM-00110,0.5770999999999998,1,Medium,payer id P008; payer type Medicaid MCO; prior authorization is required,
+CCLM-00441,0.5745,1,Medium,insurance eligibility was not verified; prior authorization is required; payer type Medicare Advantage,
+CCLM-00045,0.5699,1,Medium,payer id P008; payer type Medicaid MCO; the expected payment is low relative to billed charges,
+CCLM-00128,0.5695999999999999,1,Medium,payer id P008; payer type Medicaid MCO; prior authorization is required,
+CCLM-00171,0.5665,1,Medium,supporting documentation appears incomplete; prior authorization is required; a referral is required,
+CCLM-00450,0.5625,1,Medium,a required referral is not on file; payer id P006; prior authorization status,
+CCLM-00145,0.5619999999999999,1,Medium,insurance eligibility was not verified; visit type Inpatient; prior authorization is required,
+CCLM-00418,0.5609000000000001,1,Medium,payer id P006; prior authorization status; a referral is required,
+CCLM-00412,0.5602999999999999,1,Medium,insurance eligibility was not verified; submission occurred more than 30 days after service; the claim was submitted later than typical,
+CCLM-00404,0.5578,1,Medium,payer type Medicaid MCO; total billed; prior authorization status,
+CCLM-00448,0.5573,1,Medium,required prior authorization is not on file; a referral is required; service month num,
+CCLM-00262,0.5558000000000001,1,Medium,total billed; num diagnoses; visit type Inpatient,
+CCLM-00025,0.5557,1,Medium,a required referral is not on file; prior authorization status; prior authorization is required,
+CCLM-00321,0.5552,1,Medium,supporting documentation appears incomplete; prior authorization is required; a referral is required,
+CCLM-00050,0.5552,1,Medium,insurance eligibility was not verified; total billed; prior authorization status,
+CCLM-00015,0.5495,1,Medium,total billed; payer id P003; visit type Inpatient,
+CCLM-00371,0.5485000000000001,1,Medium,required prior authorization is not on file; a referral is required; service month num,
+CCLM-00121,0.5478000000000001,1,Medium,payer id P006; prior authorization is required; a referral is required,
+CCLM-00036,0.5416,1,Medium,submission occurred more than 30 days after service; the claim was submitted later than typical; payer id P002,
+CCLM-00312,0.5405,1,Medium,supporting documentation appears incomplete; payer id P002; prior authorization is required,
+CCLM-00466,0.5391999999999999,1,Medium,payer id P006; prior authorization is required; a referral is required,
+CCLM-00156,0.5367,1,Medium,a required referral is not on file; payer type Medicaid MCO; prior authorization is required,
+CCLM-00495,0.5345,1,Medium,payer id P006; prior authorization status; a referral is required,
+CCLM-00436,0.5312,1,Medium,payer id P006; visit type Inpatient; prior authorization status,
+CCLM-00122,0.5274,1,Medium,payer id P006; prior authorization is required; a referral is required,
+CCLM-00333,0.5265,1,Medium,payer id P006; prior authorization is required; a referral is required,
+CCLM-00048,0.5264,1,Medium,payer id P003; total billed; visit type Inpatient,
+CCLM-00393,0.5241,1,Medium,supporting documentation appears incomplete; prior authorization is required; a referral is required,
+CCLM-00120,0.5239,1,Medium,payer id P006; prior authorization status; prior authorization is required,
+CCLM-00012,0.5209,1,Medium,payer id P006; prior authorization is required; a referral is required,
+CCLM-00369,0.5189,1,Medium,payer id P006; prior authorization is required; a referral is required,
+CCLM-00061,0.5186999999999999,1,Medium,submission occurred more than 30 days after service; the claim was submitted later than typical; prior authorization is required,
+CCLM-00373,0.5152,1,Medium,the claim was submitted later than typical; submission occurred more than 30 days after service; visit type Inpatient,
+CCLM-00411,0.513,1,Medium,total billed; payer id P003; visit type Inpatient,
+CCLM-00070,0.5087,1,Medium,submission occurred more than 30 days after service; payer id P002; the claim was submitted later than typical,
+CCLM-00498,0.5071,1,Medium,payer type Medicaid MCO; prior authorization status; prior authorization is required,
+CCLM-00233,0.506,1,Medium,a required referral is not on file; total billed; prior authorization status,
+CCLM-00002,0.5025999999999999,1,Medium,submission occurred more than 30 days after service; payer id P003; prior authorization status,
+CCLM-00194,0.5019,1,Medium,payer type Medicaid MCO; prior authorization status; prior authorization is required,
+CCLM-00278,0.5005,1,Medium,payer id P006; prior authorization status; a referral is required,
+CCLM-00101,0.4977,1,Medium,payer type Medicaid MCO; prior authorization is required; a referral is required,
+CCLM-00320,0.49709999999999993,1,Medium,payer type Medicaid MCO; the expected payment is low relative to billed charges; prior authorization is required,
+CCLM-00423,0.4957,1,Medium,payer id P010; prior authorization is required; a referral is required,
+CCLM-00251,0.4956,1,Medium,prior authorization status; payer id P010; prior authorization is required,
+CCLM-00144,0.4947,1,Medium,total billed; payer type Medicaid MCO; visit type Inpatient,
+CCLM-00422,0.48869999999999997,1,Medium,payer type Medicaid MCO; prior authorization is required; a referral is required,
+CCLM-00315,0.4866,1,Medium,payer type Medicaid MCO; visit type Inpatient; prior authorization status,
+CCLM-00076,0.48629999999999995,1,Medium,payer type Medicaid MCO; the expected payment is low relative to billed charges; prior authorization is required,
+CCLM-00394,0.48349999999999993,1,Medium,payer type Medicaid MCO; prior authorization is required; a referral is required,
+CCLM-00484,0.483,1,Medium,payer id P006; prior authorization is required; a referral is required,
+CCLM-00065,0.48069999999999996,1,Medium,submission occurred more than 30 days after service; the claim was submitted later than typical; payer id P002,
+CCLM-00149,0.48059999999999997,1,Medium,payer id P006; visit type Inpatient; prior authorization is required,
+CCLM-00275,0.47969999999999996,1,Medium,payer type Medicaid MCO; visit type Inpatient; prior authorization status,
+CCLM-00379,0.47869999999999996,1,Medium,payer type Medicaid MCO; prior authorization is required; a referral is required,
+CCLM-00452,0.4768,1,Medium,payer type Medicaid MCO; prior authorization is required; a referral is required,
+CCLM-00430,0.4764999999999999,1,Medium,insurance eligibility was not verified; payer id P002; prior authorization is required,
+CCLM-00089,0.47509999999999997,1,Medium,payer type Medicaid MCO; visit type Inpatient; prior authorization status,
+CCLM-00148,0.4721,1,Medium,insurance eligibility was not verified; visit type Inpatient; prior authorization status,
+CCLM-00020,0.46840000000000004,1,Medium,insurance eligibility was not verified; visit type Inpatient; prior authorization status,
+CCLM-00287,0.4627,1,Medium,supporting documentation appears incomplete; prior authorization status; a referral is required,
+CCLM-00052,0.4558,1,Medium,supporting documentation appears incomplete; prior authorization is required; a referral is required,
+CCLM-00067,0.4545,1,Medium,payer type Medicaid MCO; the expected payment is low relative to billed charges; prior authorization status,
+CCLM-00449,0.4538,1,Medium,payer type Medicaid MCO; prior authorization status; a referral is required,
+CCLM-00018,0.4534,1,Medium,payer type Medicaid MCO; prior authorization is required; the expected payment is low relative to billed charges,
+CCLM-00319,0.4508,1,Medium,payer type Medicaid MCO; visit type Inpatient; prior authorization status,
+CCLM-00113,0.4495,1,Medium,payer id P006; prior authorization is required; a referral is required,
+CCLM-00081,0.44939999999999997,1,Medium,payer id P006; prior authorization is required; payer type Medicare Advantage,
+CCLM-00091,0.44689999999999996,1,Medium,submission occurred more than 30 days after service; the claim was submitted later than typical; prior authorization status,
+CCLM-00031,0.4468,1,Medium,total billed; num diagnoses; visit type Inpatient,
+CCLM-00286,0.4428,1,Medium,a required referral is not on file; payer id P003; prior authorization is required,
+CCLM-00291,0.4366,1,Medium,payer type Medicaid MCO; the expected payment is low relative to billed charges; prior authorization is required,
+CCLM-00220,0.4352,1,Medium,a required referral is not on file; payer id P010; prior authorization is required,
+CCLM-00159,0.4342,1,Medium,total billed; visit type Inpatient; prior authorization status,
+CCLM-00325,0.43279999999999996,1,Medium,payer type Medicaid MCO; prior authorization is required; a referral is required,
+CCLM-00359,0.4316,1,Medium,total billed; visit type Inpatient; prior authorization is required,
+CCLM-00349,0.4303,1,Medium,visit type Inpatient; prior authorization status; a referral is required,
+CCLM-00162,0.4285,1,Medium,payer id P003; prior authorization is required; a referral is required,
+CCLM-00472,0.42839999999999995,1,Medium,num diagnoses; visit type Inpatient; prior authorization status,
+CCLM-00238,0.42499999999999993,1,Medium,submission occurred more than 30 days after service; payer id P002; prior authorization status,
+CCLM-00150,0.4241999999999999,1,Medium,prior authorization status; prior authorization is required; a referral is required,
+CCLM-00398,0.42129999999999995,1,Medium,payer id P006; prior authorization status; a referral is required,
+CCLM-00437,0.41769999999999996,1,Medium,payer type Medicaid MCO; prior authorization status; prior authorization is required,
+CCLM-00355,0.4173,1,Medium,submission occurred more than 30 days after service; the claim was submitted later than typical; num diagnoses,
+CCLM-00271,0.41689999999999994,1,Medium,payer type Medicaid MCO; prior authorization is required; the expected payment is low relative to billed charges,
+CCLM-00007,0.4148,1,Medium,insurance eligibility was not verified; prior authorization is required; a referral is required,
+CCLM-00216,0.41059999999999997,1,Medium,insurance eligibility was not verified; prior authorization status; prior authorization is required,
+CCLM-00141,0.4104,1,Medium,payer type Medicaid MCO; total billed; prior authorization is required,
+CCLM-00362,0.40669999999999995,1,Medium,payer id P003; visit type Inpatient; prior authorization status,
+CCLM-00229,0.4058,1,Medium,payer id P010; prior authorization is required; a referral is required,
+CCLM-00440,0.4028,1,Medium,visit type Inpatient; prior authorization status; payer id P010,
+CCLM-00332,0.3984,1,Medium,payer type Medicaid MCO; the expected payment is low relative to billed charges; prior authorization is required,
+CCLM-00075,0.39149999999999996,1,Medium,payer type Medicaid MCO; the expected payment is low relative to billed charges; prior authorization is required,
+CCLM-00109,0.39080000000000004,1,Medium,payer type Medicaid MCO; the expected payment is low relative to billed charges; prior authorization is required,
+CCLM-00486,0.3903,1,Medium,total billed; prior authorization is required; a referral is required,
+CCLM-00074,0.3901,1,Medium,payer id P010; prior authorization is required; a referral is required,
+CCLM-00030,0.3886,1,Medium,payer type Medicaid MCO; prior authorization status; a referral is required,
+CCLM-00169,0.3821,1,Medium,payer type Medicaid MCO; prior authorization status; prior authorization is required,
+CCLM-00451,0.3814,1,Medium,prior authorization status; payer id P010; prior authorization is required,
+CCLM-00460,0.3802,1,Medium,prior authorization status; payer id P010; prior authorization is required,
+CCLM-00097,0.3799,1,Medium,payer id P010; prior authorization is required; a referral is required,
+CCLM-00183,0.3786,1,Medium,payer id P006; prior authorization is required; payer type Medicare Advantage,
+CCLM-00118,0.3768,1,Medium,prior authorization is required; a referral is required; payer type Medicare Advantage,
+CCLM-00164,0.3721,1,Medium,payer type Medicaid MCO; prior authorization status; a referral is required,
+CCLM-00428,0.3715,1,Medium,payer id P003; prior authorization status; prior authorization is required,
+CCLM-00281,0.36819999999999997,1,Medium,payer id P010; prior authorization is required; a referral is required,
+CCLM-00086,0.36779999999999996,1,Medium,payer id P010; prior authorization is required; a referral is required,
+CCLM-00316,0.36419999999999997,1,Medium,prior authorization is required; a referral is required; referral status,
+CCLM-00496,0.3625,1,Medium,prior authorization is required; the expected payment is low relative to billed charges; a referral is required,
+CCLM-00367,0.36179999999999995,1,Medium,payer type Medicaid MCO; prior authorization is required; a referral is required,
+CCLM-00438,0.36149999999999993,1,Medium,visit type Inpatient; prior authorization status; a referral is required,
+CCLM-00060,0.35750000000000004,1,Medium,prior authorization status; a referral is required; payer type Medicare Advantage,
+CCLM-00219,0.35559999999999997,1,Medium,insurance eligibility was not verified; prior authorization is required; a referral is required,
+CCLM-00444,0.3533,1,Medium,prior authorization status; payer id P010; prior authorization is required,
+CCLM-00374,0.35209999999999997,1,Medium,payer type Medicaid MCO; prior authorization is required; referral status,
+CCLM-00298,0.3513,1,Medium,prior authorization status; payer id P010; a referral is required,
+CCLM-00249,0.35059999999999997,1,Medium,payer id P003; prior authorization is required; a referral is required,
+CCLM-00429,0.3465,1,Medium,payer id P006; prior authorization is required; payer type Medicare Advantage,
+CCLM-00140,0.3463,1,Medium,the expected payment is low relative to billed charges; prior authorization is required; a referral is required,
+CCLM-00200,0.34569999999999995,1,Medium,payer id P002; visit type Inpatient; prior authorization status,
+CCLM-00079,0.34209999999999996,1,Medium,prior authorization status; prior authorization is required; a referral is required,
+CCLM-00035,0.3328999999999999,1,Medium,payer id P003; prior authorization is required; a referral is required,
+CCLM-00243,0.3319,1,Medium,payer id P010; prior authorization is required; a referral is required,
+CCLM-00479,0.3302,1,Medium,prior authorization status; prior authorization is required; a referral is required,
+CCLM-00024,0.3299,1,Medium,payer id P002; visit type Inpatient; prior authorization status,
+CCLM-00245,0.3293,1,Medium,payer id P010; prior authorization is required; a referral is required,
+CCLM-00489,0.32770000000000005,1,Medium,prior authorization is required; a referral is required; payer type Medicare Advantage,
+CCLM-00260,0.3258,1,Medium,payer id P006; prior authorization is required; payer type Medicare Advantage,
+CCLM-00066,0.32189999999999996,1,Medium,prior authorization status; a referral is required; payer type Medicare Advantage,
+CCLM-00112,0.3217,1,Medium,payer id P003; prior authorization status; a referral is required,
+CCLM-00350,0.3208,1,Medium,payer id P003; prior authorization status; prior authorization is required,
+CCLM-00301,0.315,1,Medium,payer id P003; visit type Inpatient; prior authorization status,
+CCLM-00457,0.3142,1,Medium,total billed; prior authorization is required; a referral is required,
+CCLM-00008,0.31310000000000004,1,Medium,payer id P002; prior authorization status; prior authorization is required,
+CCLM-00038,0.311,1,Medium,payer id P006; prior authorization is required; payer type Medicare Advantage,
+CCLM-00409,0.3102,1,Medium,insurance eligibility was not verified; prior authorization is required; a referral is required,
+CCLM-00283,0.3094,1,Medium,payer id P010; prior authorization is required; a referral is required,
+CCLM-00302,0.3087,1,Medium,payer id P003; prior authorization is required; a referral is required,
+CCLM-00277,0.30529999999999996,1,Medium,a required referral is not on file; visit type Inpatient; prior authorization is required,
+CCLM-00391,0.29979999999999996,1,Low,payer id P003; prior authorization is required; a referral is required,"This claim has a relatively low estimated denial risk (30%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00129,0.2978,1,Low,prior authorization is required; a referral is required; total billed,"This claim has a relatively low estimated denial risk (30%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00106,0.29189999999999994,1,Low,payer type Medicaid MCO; the expected payment is low relative to billed charges; prior authorization status,"This claim has a relatively low estimated denial risk (29%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00188,0.29129999999999995,1,Low,visit type Inpatient; prior authorization status; payer type Medicare Advantage,"This claim has a relatively low estimated denial risk (29%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00351,0.2893,1,Low,payer id P003; prior authorization is required; a referral is required,"This claim has a relatively low estimated denial risk (29%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00434,0.2879,0,Low,payer id P003; prior authorization is required; a referral is required,"This claim has a relatively low estimated denial risk (29%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00160,0.2869,0,Low,payer id P010; prior authorization is required; a referral is required,"This claim has a relatively low estimated denial risk (29%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00071,0.2869,0,Low,payer type Medicaid MCO; the expected payment is low relative to billed charges; prior authorization status,"This claim has a relatively low estimated denial risk (29%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00057,0.2843,0,Low,payer type Medicaid MCO; prior authorization is required; referral status,"This claim has a relatively low estimated denial risk (28%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00227,0.2823,0,Low,prior authorization is required; a referral is required; service month num,"This claim has a relatively low estimated denial risk (28%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00309,0.2819,0,Low,payer id P003; prior authorization is required; a referral is required,"This claim has a relatively low estimated denial risk (28%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00021,0.2813,0,Low,payer id P003; prior authorization is required; a referral is required,"This claim has a relatively low estimated denial risk (28%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00069,0.2811,0,Low,payer id P003; prior authorization is required; a referral is required,"This claim has a relatively low estimated denial risk (28%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00246,0.2804,0,Low,submission occurred more than 30 days after service; the claim was submitted later than typical; prior authorization is required,"This claim has a relatively low estimated denial risk (28%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00181,0.2749,0,Low,prior authorization is required; a referral is required; the claim was submitted later than typical,"This claim has a relatively low estimated denial risk (27%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00417,0.27040000000000003,0,Low,submission occurred more than 30 days after service; the claim was submitted later than typical; prior authorization is required,"This claim has a relatively low estimated denial risk (27%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00414,0.26830000000000004,0,Low,payer id P002; prior authorization status; prior authorization is required,"This claim has a relatively low estimated denial risk (27%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00469,0.26580000000000004,0,Low,payer type Medicaid MCO; prior authorization status; the expected payment is low relative to billed charges,"This claim has a relatively low estimated denial risk (27%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00480,0.26289999999999997,0,Low,payer id P003; prior authorization is required; a referral is required,"This claim has a relatively low estimated denial risk (26%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00107,0.262,0,Low,insurance eligibility was not verified; prior authorization is required; a referral is required,"This claim has a relatively low estimated denial risk (26%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00016,0.2615,0,Low,payer id P002; prior authorization is required; a referral is required,"This claim has a relatively low estimated denial risk (26%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00395,0.2596,0,Low,visit type Inpatient; prior authorization status; a referral is required,"This claim has a relatively low estimated denial risk (26%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00241,0.2574,0,Low,submission occurred more than 30 days after service; prior authorization status; the claim was submitted later than typical,"This claim has a relatively low estimated denial risk (26%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00400,0.25329999999999997,0,Low,payer id P003; prior authorization is required; a referral is required,"This claim has a relatively low estimated denial risk (25%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00043,0.25079999999999997,0,Low,payer type Medicaid MCO; prior authorization status; referral status,"This claim has a relatively low estimated denial risk (25%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00059,0.25,0,Low,payer id P003; prior authorization is required; a referral is required,"This claim has a relatively low estimated denial risk (25%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00343,0.24889999999999998,0,Low,prior authorization status; a referral is required; the claim was submitted later than typical,"This claim has a relatively low estimated denial risk (25%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00420,0.2473,0,Low,prior authorization is required; a referral is required; service month num,"This claim has a relatively low estimated denial risk (25%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00330,0.24679999999999996,0,Low,payer id P003; total billed; prior authorization status,"This claim has a relatively low estimated denial risk (25%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00083,0.2455,0,Low,payer id P003; prior authorization is required; a referral is required,"This claim has a relatively low estimated denial risk (25%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00292,0.24399999999999997,0,Low,payer id P003; visit type Inpatient; prior authorization is required,"This claim has a relatively low estimated denial risk (24%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00453,0.2438,0,Low,payer id P002; prior authorization is required; a referral is required,"This claim has a relatively low estimated denial risk (24%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00223,0.2435,0,Low,prior authorization is required; payer type Medicare Advantage; referral status,"This claim has a relatively low estimated denial risk (24%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00201,0.2432,0,Low,payer id P003; prior authorization is required; a referral is required,"This claim has a relatively low estimated denial risk (24%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00047,0.24259999999999998,0,Low,payer id P003; prior authorization status; a referral is required,"This claim has a relatively low estimated denial risk (24%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00266,0.24080000000000001,0,Low,submission occurred more than 30 days after service; the claim was submitted later than typical; prior authorization is required,"This claim has a relatively low estimated denial risk (24%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00497,0.23809999999999998,0,Low,insurance eligibility was not verified; prior authorization is required; a referral is required,"This claim has a relatively low estimated denial risk (24%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00306,0.23729999999999998,0,Low,payer id P002; prior authorization is required; a referral is required,"This claim has a relatively low estimated denial risk (24%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00346,0.2366,0,Low,payer id P003; prior authorization status; a referral is required,"This claim has a relatively low estimated denial risk (24%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00095,0.2356,0,Low,prior authorization status; payer type Medicare Advantage; referral status,"This claim has a relatively low estimated denial risk (24%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00353,0.23420000000000002,0,Low,submission occurred more than 30 days after service; the claim was submitted later than typical; prior authorization status,"This claim has a relatively low estimated denial risk (23%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00454,0.23299999999999996,0,Low,prior authorization status; payer id P010; a referral is required,"This claim has a relatively low estimated denial risk (23%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00366,0.23049999999999998,0,Low,insurance eligibility was not verified; prior authorization status; referral status,"This claim has a relatively low estimated denial risk (23%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00261,0.22849999999999998,0,Low,prior authorization is required; a referral is required; service month num,"This claim has a relatively low estimated denial risk (23%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00132,0.228,0,Low,total billed; num diagnoses; visit type Inpatient,"This claim has a relatively low estimated denial risk (23%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00396,0.2171,0,Low,payer id P002; prior authorization is required; a referral is required,"This claim has a relatively low estimated denial risk (22%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00127,0.21159999999999998,0,Low,payer id P002; prior authorization is required; a referral is required,"This claim has a relatively low estimated denial risk (21%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00389,0.2072,0,Low,prior authorization is required; a referral is required; service month num,"This claim has a relatively low estimated denial risk (21%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00256,0.20679999999999998,0,Low,prior authorization status; a referral is required; service month num,"This claim has a relatively low estimated denial risk (21%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00348,0.20390000000000003,0,Low,a required referral is not on file; prior authorization is required; num diagnoses,"This claim has a relatively low estimated denial risk (20%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00483,0.20229999999999998,0,Low,payer id P002; prior authorization is required; a referral is required,"This claim has a relatively low estimated denial risk (20%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00490,0.2021,0,Low,a required referral is not on file; prior authorization is required; service month num,"This claim has a relatively low estimated denial risk (20%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00131,0.1987,0,Low,prior authorization status; a referral is required; service month num,"This claim has a relatively low estimated denial risk (20%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00493,0.19679999999999997,0,Low,payer id P002; prior authorization is required; a referral is required,"This claim has a relatively low estimated denial risk (20%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00226,0.19319999999999998,0,Low,prior authorization is required; a referral is required; service month num,"This claim has a relatively low estimated denial risk (19%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00218,0.193,0,Low,payer id P002; prior authorization status; a referral is required,"This claim has a relatively low estimated denial risk (19%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00293,0.19219999999999998,0,Low,prior authorization is required; payer type Medicare Advantage; referral status,"This claim has a relatively low estimated denial risk (19%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00027,0.1897,0,Low,prior authorization is required; payer type Medicare Advantage; referral status,"This claim has a relatively low estimated denial risk (19%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00297,0.18969999999999998,0,Low,prior authorization status; a referral is required; service month num,"This claim has a relatively low estimated denial risk (19%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00064,0.18839999999999998,0,Low,payer type Medicaid MCO; prior authorization status; the expected payment is low relative to billed charges,"This claim has a relatively low estimated denial risk (19%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00133,0.18739999999999998,0,Low,prior authorization status; payer id P010; referral status,"This claim has a relatively low estimated denial risk (19%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00210,0.18569999999999998,0,Low,total billed; prior authorization is required; referral status,"This claim has a relatively low estimated denial risk (19%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00387,0.18530000000000002,0,Low,a required referral is not on file; num diagnoses; total billed,"This claim has a relatively low estimated denial risk (19%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00197,0.18469999999999998,0,Low,payer id P003; prior authorization is required; referral status,"This claim has a relatively low estimated denial risk (18%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00276,0.1838,0,Low,payer id P002; prior authorization is required; a referral is required,"This claim has a relatively low estimated denial risk (18%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00172,0.18339999999999998,0,Low,total billed; visit type Inpatient; prior authorization status,"This claim has a relatively low estimated denial risk (18%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00193,0.1756,0,Low,visit type Inpatient; prior authorization status; a referral is required,"This claim has a relatively low estimated denial risk (18%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00211,0.1746,0,Low,payer id P003; prior authorization is required; referral status,"This claim has a relatively low estimated denial risk (17%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00236,0.17170000000000002,0,Low,prior authorization status; prior authorization is required; referral status,"This claim has a relatively low estimated denial risk (17%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00342,0.1712,0,Low,total billed; num diagnoses; visit type Inpatient,"This claim has a relatively low estimated denial risk (17%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00336,0.1699,0,Low,payer id P003; prior authorization is required; referral status,"This claim has a relatively low estimated denial risk (17%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00335,0.1677,0,Low,payer id P002; prior authorization is required; a referral is required,"This claim has a relatively low estimated denial risk (17%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00363,0.1657,0,Low,payer id P010; prior authorization is required; referral status,"This claim has a relatively low estimated denial risk (17%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00111,0.1614,0,Low,payer id P002; prior authorization status; a referral is required,"This claim has a relatively low estimated denial risk (16%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00123,0.1584,0,Low,payer id P002; prior authorization is required; a referral is required,"This claim has a relatively low estimated denial risk (16%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00340,0.1515,0,Low,visit type Inpatient; prior authorization status; a referral is required,"This claim has a relatively low estimated denial risk (15%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00289,0.1497,0,Low,payer id P002; prior authorization status; a referral is required,"This claim has a relatively low estimated denial risk (15%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00161,0.1476,0,Low,prior authorization is required; a referral is required; referral status,"This claim has a relatively low estimated denial risk (15%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00462,0.14739999999999998,0,Low,payer id P002; prior authorization is required; a referral is required,"This claim has a relatively low estimated denial risk (15%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00119,0.14709999999999998,0,Low,payer id P002; prior authorization status; a referral is required,"This claim has a relatively low estimated denial risk (15%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00267,0.14189999999999997,0,Low,payer id P003; prior authorization is required; referral status,"This claim has a relatively low estimated denial risk (14%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00274,0.14129999999999998,0,Low,visit type Inpatient; prior authorization is required; a referral is required,"This claim has a relatively low estimated denial risk (14%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00072,0.1408,0,Low,prior authorization is required; a referral is required; service month num,"This claim has a relatively low estimated denial risk (14%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00347,0.1361,0,Low,prior authorization is required; a referral is required; service month num,"This claim has a relatively low estimated denial risk (14%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00033,0.1323,0,Low,total billed; visit type Inpatient; prior authorization status,"This claim has a relatively low estimated denial risk (13%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00300,0.13160000000000002,0,Low,total billed; prior authorization status; prior authorization is required,"This claim has a relatively low estimated denial risk (13%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00198,0.1301,0,Low,prior authorization is required; a referral is required; the claim was submitted later than typical,"This claim has a relatively low estimated denial risk (13%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00228,0.1275,0,Low,visit type Inpatient; prior authorization status; a referral is required,"This claim has a relatively low estimated denial risk (13%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00155,0.12739999999999999,0,Low,payer id P002; prior authorization is required; referral status,"This claim has a relatively low estimated denial risk (13%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00084,0.124,0,Low,payer id P002; prior authorization is required; referral status,"This claim has a relatively low estimated denial risk (12%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00357,0.1238,0,Low,prior authorization status; a referral is required; the claim was submitted later than typical,"This claim has a relatively low estimated denial risk (12%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00078,0.11869999999999999,0,Low,prior authorization is required; a referral is required; service month num,"This claim has a relatively low estimated denial risk (12%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00056,0.1186,0,Low,payer id P002; prior authorization status; referral status,"This claim has a relatively low estimated denial risk (12%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00001,0.1176,0,Low,prior authorization is required; a referral is required; service month num,"This claim has a relatively low estimated denial risk (12%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00323,0.1161,0,Low,prior authorization is required; a referral is required; service month num,"This claim has a relatively low estimated denial risk (12%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00426,0.1161,0,Low,prior authorization status; a referral is required; service month num,"This claim has a relatively low estimated denial risk (12%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00406,0.1144,0,Low,prior authorization is required; a referral is required; referral status,"This claim has a relatively low estimated denial risk (11%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00265,0.11420000000000001,0,Low,prior authorization is required; a referral is required; total billed,"This claim has a relatively low estimated denial risk (11%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00167,0.1118,0,Low,prior authorization status; prior authorization is required; a referral is required,"This claim has a relatively low estimated denial risk (11%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00264,0.11170000000000001,0,Low,prior authorization is required; a referral is required; num diagnoses,"This claim has a relatively low estimated denial risk (11%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00146,0.10679999999999999,0,Low,payer id P002; prior authorization status; total billed,"This claim has a relatively low estimated denial risk (11%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00034,0.102,0,Low,visit type Inpatient; prior authorization status; a referral is required,"This claim has a relatively low estimated denial risk (10%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00465,0.09979999999999999,0,Low,prior authorization status; prior authorization is required; a referral is required,"This claim has a relatively low estimated denial risk (10%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00425,0.09670000000000001,0,Low,prior authorization is required; a referral is required; service month num,"This claim has a relatively low estimated denial risk (10%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00456,0.0966,0,Low,prior authorization is required; a referral is required; service month num,"This claim has a relatively low estimated denial risk (10%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00322,0.0964,0,Low,prior authorization status; prior authorization is required; a referral is required,"This claim has a relatively low estimated denial risk (10%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00105,0.0958,0,Low,prior authorization status; a referral is required; service month num,"This claim has a relatively low estimated denial risk (10%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00258,0.09089999999999998,0,Low,visit type Inpatient; prior authorization status; a referral is required,"This claim has a relatively low estimated denial risk (9%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00041,0.09069999999999999,0,Low,prior authorization status; a referral is required; service month num,"This claim has a relatively low estimated denial risk (9%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00327,0.09009999999999999,0,Low,prior authorization is required; a referral is required; service month num,"This claim has a relatively low estimated denial risk (9%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00499,0.0848,0,Low,prior authorization is required; a referral is required; service month num,"This claim has a relatively low estimated denial risk (8%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00208,0.0837,0,Low,payer id P002; prior authorization status; a referral is required,"This claim has a relatively low estimated denial risk (8%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00026,0.0798,0,Low,prior authorization is required; a referral is required; service month num,"This claim has a relatively low estimated denial risk (8%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00100,0.0788,0,Low,prior authorization is required; a referral is required; service month num,"This claim has a relatively low estimated denial risk (8%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00242,0.07869999999999999,0,Low,payer id P002; prior authorization is required; referral status,"This claim has a relatively low estimated denial risk (8%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00356,0.07640000000000001,0,Low,prior authorization is required; a referral is required; num diagnoses,"This claim has a relatively low estimated denial risk (8%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00485,0.0756,0,Low,prior authorization status; prior authorization is required; a referral is required,"This claim has a relatively low estimated denial risk (8%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00093,0.0722,0,Low,visit type Inpatient; prior authorization status; a referral is required,"This claim has a relatively low estimated denial risk (7%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00010,0.0694,0,Low,prior authorization is required; a referral is required; service month num,"This claim has a relatively low estimated denial risk (7%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00175,0.0692,0,Low,visit type Inpatient; prior authorization status; a referral is required,"This claim has a relatively low estimated denial risk (7%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00433,0.0679,0,Low,prior authorization is required; a referral is required; service month num,"This claim has a relatively low estimated denial risk (7%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00361,0.06470000000000001,0,Low,prior authorization is required; a referral is required; service month num,"This claim has a relatively low estimated denial risk (6%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00186,0.061799999999999994,0,Low,prior authorization is required; a referral is required; service month num,"This claim has a relatively low estimated denial risk (6%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00029,0.061399999999999996,0,Low,prior authorization is required; a referral is required; service month num,"This claim has a relatively low estimated denial risk (6%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00244,0.0613,0,Low,num diagnoses; visit type Inpatient; prior authorization status,"This claim has a relatively low estimated denial risk (6%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00237,0.0601,0,Low,num diagnoses; visit type Inpatient; prior authorization status,"This claim has a relatively low estimated denial risk (6%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00205,0.056900000000000006,0,Low,prior authorization status; a referral is required; referral status,"This claim has a relatively low estimated denial risk (6%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00138,0.0562,0,Low,prior authorization is required; a referral is required; the claim was submitted later than typical,"This claim has a relatively low estimated denial risk (6%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00303,0.055799999999999995,0,Low,prior authorization status; a referral is required; service month num,"This claim has a relatively low estimated denial risk (6%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00368,0.0556,0,Low,prior authorization is required; referral status; the claim was submitted later than typical,"This claim has a relatively low estimated denial risk (6%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00399,0.05329999999999999,0,Low,prior authorization status; a referral is required; service month num,"This claim has a relatively low estimated denial risk (5%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00415,0.0464,0,Low,prior authorization status; prior authorization is required; a referral is required,"This claim has a relatively low estimated denial risk (5%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00427,0.0457,0,Low,prior authorization status; a referral is required; referral status,"This claim has a relatively low estimated denial risk (5%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00358,0.044,0,Low,prior authorization is required; a referral is required; service month num,"This claim has a relatively low estimated denial risk (4%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00096,0.0378,0,Low,visit type Inpatient; prior authorization is required; referral status,"This claim has a relatively low estimated denial risk (4%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00232,0.0332,0,Low,prior authorization status; a referral is required; service month num,"This claim has a relatively low estimated denial risk (3%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00090,0.031799999999999995,0,Low,prior authorization is required; a referral is required; service month num,"This claim has a relatively low estimated denial risk (3%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00482,0.0288,0,Low,prior authorization is required; referral status; service month num,"This claim has a relatively low estimated denial risk (3%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00225,0.0288,0,Low,num diagnoses; prior authorization is required; referral status,"This claim has a relatively low estimated denial risk (3%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00022,0.024999999999999998,0,Low,prior authorization is required; a referral is required; service month num,"This claim has a relatively low estimated denial risk (2%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00284,0.024800000000000003,0,Low,prior authorization is required; a referral is required; service month num,"This claim has a relatively low estimated denial risk (2%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00273,0.024099999999999996,0,Low,prior authorization status; a referral is required; service month num,"This claim has a relatively low estimated denial risk (2%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00419,0.0209,0,Low,prior authorization is required; a referral is required; service month num,"This claim has a relatively low estimated denial risk (2%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00329,0.0193,0,Low,prior authorization status; a referral is required; service month num,"This claim has a relatively low estimated denial risk (2%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00403,0.015,0,Low,prior authorization is required; referral status; service month num,"This claim has a relatively low estimated denial risk (2%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00185,0.0144,0,Low,prior authorization status; a referral is required; num diagnoses,"This claim has a relatively low estimated denial risk (1%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00445,0.013999999999999999,0,Low,prior authorization is required; a referral is required; service month num,"This claim has a relatively low estimated denial risk (1%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00250,0.0137,0,Low,prior authorization status; a referral is required; service month num,"This claim has a relatively low estimated denial risk (1%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00153,0.0121,0,Low,prior authorization status; a referral is required; service month num,"This claim has a relatively low estimated denial risk (1%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00458,0.008700000000000001,0,Low,prior authorization is required; referral status; service month num,"This claim has a relatively low estimated denial risk (1%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."
+CCLM-00442,0.008100000000000001,0,Low,prior authorization is required; referral status; service month num,"This claim has a relatively low estimated denial risk (1%), and no major preventable issue stands out in the available fields. Proceed with normal checks; this is a risk estimate, not a guarantee of payment."

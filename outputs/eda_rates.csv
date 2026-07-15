@@ -1,0 +1,11 @@
+feature,value,claims,denial_rate
+missing_documentation_flag,0,2596,0.17642526964560862
+missing_documentation_flag,1,604,0.38576158940397354
+eligibility_verified,0,420,0.3595238095238095
+eligibility_verified,1,2780,0.19424460431654678
+is_in_network,0,583,0.24871355060034306
+is_in_network,1,2617,0.20863584256782575
+prior_auth_required,0,1984,0.18397177419354838
+prior_auth_required,1,1216,0.2680921052631579
+referral_required,0,2291,0.20515058926233087
+referral_required,1,909,0.24312431243124313
